@@ -1,0 +1,2 @@
+# Fikruyy-
+Minta maaf lucu
